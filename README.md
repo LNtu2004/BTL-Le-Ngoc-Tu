@@ -155,7 +155,7 @@ services:
     environment:
       PMA_HOST: mariadb
  
-  cloudflared:
+    cloudflared:
     image: cloudflare/cloudflared:latest
     container_name: cloudflared
     restart: unless-stopped
