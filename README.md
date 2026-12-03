@@ -77,4 +77,7 @@ Nhập tiếp lệnh " sudo apt update " và " sudo apt install -y docker.io " H
 Bước 3 Kiểm tra Docker daemon
 Bằng lệnh " sudo service docker start " ( nhớ nhập password lúc bạn thiết lập ubuntu nhé ! ) và " sudo docker ps "
 <img width="1596" height="192" alt="image" src="https://github.com/user-attachments/assets/660937aa-5ac3-4d36-8f1b-45a03944ecad" />
+Bước 4: Cài Docker Compose
+Cài bằng lệnh " sudo apt install docker-compose -y "
+<img width="1067" height="351" alt="Ảnh chụp màn hình 2026-12-03 222837" src="https://github.com/user-attachments/assets/c826b6fd-be5d-4d5d-885b-f84ce1845c25" />
 
