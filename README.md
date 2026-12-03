@@ -253,6 +253,17 @@ Nhập " nano site2/index.html " làm nó như trên
 Sơ đồ cây và các hoạt động chạy được:
 <img width="1920" height="564" alt="Ảnh chụp màn hình 2026-12-04 015629" src="https://github.com/user-attachments/assets/4ed73a90-fcdf-4eb3-b62a-cd2c85444f1f" />
 <img width="686" height="345" alt="image" src="https://github.com/user-attachments/assets/5f828fe9-91e1-48b6-9458-cf097e3634c2" />
+
+# III Kết luận 
+Trong bài tập này, em đã xây dựng thành công môi trường máy chủ trên Linux (WSL Ubuntu), cài đặt và cấu hình Docker, Docker Compose để triển khai đồng thời nhiều dịch vụ bao gồm Nginx, Node-RED, MariaDB, phpMyAdmin và Cloudflare Tunnel. Hệ thống được triển khai theo mô hình container hóa giúp việc quản lý, cấu hình và mở rộng dịch vụ trở nên thuận tiện hơn.
+
+Em đã cấu hình thành công Nginx với cơ chế Virtual Host để vận hành độc lập hai website trên hai tên miền thực tế:
+
+k59kmt.ngoctu123.id.vn
+kmt.ngoctu123.id.vn
+
+Thông qua Cloudflare Tunnel, các website đã được công khai ra Internet mà không cần cấu hình NAT hoặc mở cổng trên modem.
+
 # Bài 2
 Bước 1: Mở Node-RED
 Thông qua web " http://localhost:1880 "
@@ -260,25 +271,23 @@ Bước 2: Tạo API
 Kéo 3 node ra ngoài gồm : http in , function , http response.
 Với node 1 thì chỗ url ta thêm " /tacke " , 
 node 2 ta thêm 
-" msg.payload = {
-    ok: 1,
-    msg: "Thành công",
-    dssv: [
-        {
-            name: "Lê Ngọc Tú",
-            msv: "K225480106069",
-            money: 1000
-        },
-        {
-            name: "Nguyễn Văn A",
-            msv: "123456",
-            money: 2000
-        }
-    ]
-};
-
-return msg; "
-Còn node 3 ta để mặc định 
+"{
+  "ok": 1,
+  "msg": "Thành công",
+  "dssv": [
+    {
+      "name": "Lê Ngọc Tú",
+      "msv": "K225480106069",
+      "money": 1000
+    },
+    {
+      "name": "Nguyễn Văn A",
+      "msv": "123456",
+      "money": 2000
+    }
+  ]
+}"
+Còn node 3 ta để mặc định .
 <img width="1920" height="967" alt="image" src="https://github.com/user-attachments/assets/a636f42d-71ff-49f6-9c57-7d374d07d3b2" />
 <img width="1916" height="963" alt="image" src="https://github.com/user-attachments/assets/befd5c3f-6e5a-4cc1-be51-1252e2a4e71e" />
 Sau đó nối nó với nhau từ trái qua phải rồi nhấn deloy là được
@@ -286,3 +295,94 @@ Sau đó nối nó với nhau từ trái qua phải rồi nhấn deloy là đư�
 Kiểm tra api tacke xem nó có trả về đúng dữ liệu mà ta nhập vô function hay không qua web " http://localhost:1880/tacke "
 <img width="1920" height="450" alt="Ảnh chụp màn hình 2026-12-04 032834" src="https://github.com/user-attachments/assets/00850c81-a1df-40d6-8034-dcf4a43da145" />
 
+Bước 4: Reverse Proxy qua Nginx
+Mở WSL nhập " nano nginx/conf.d/kmt.conf " và nhập lệnh :
+server {
+
+    listen 80;
+
+    server_name kmt.ngoctu123.id.vn;
+
+    root /var/www/site2;
+
+    index index.html;
+
+    location /api/ {
+
+        proxy_pass http://nodered:1880/;
+
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+
+    }
+}
+
+Bước 5: Test API qua Domain 
+Ta sẽ kiểm tra nó qua domain của chính chúng ta nhưng thêm đuôi /api/tacke xem nó hoạt động không hay lỗi gì không 
+<img width="1920" height="486" alt="Ảnh chụp màn hình 2026-12-04 032846" src="https://github.com/user-attachments/assets/bfa7d3db-d559-4b91-a537-acb101e687e3" />
+Vậy là nó không có lỗi gì hết hoạt động được 
+Bước 6: Frontend Javascript
+Vẫn ở WSL ta nhập " nano site2/index.html " để vố test xem nó có frontend được không ta nhập lệnh này rồi kiểm tra 
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Bài tập lớn Node-RED API</title>
+</head>
+
+<body>
+
+<h1>LÊ NGỌC TÚ</h1>
+
+<p>MSSV: K225480106069</p>
+
+<h2>Danh sách sinh viên</h2>
+
+<button onclick="loadData()">
+Tải dữ liệu
+</button>
+
+<div id="result"></div>
+
+<script>
+
+async function loadData(){
+
+    const response =
+        await fetch('/api/tacke');
+
+    const data =
+        await response.json();
+
+    let html = '';
+
+    data.dssv.forEach(item => {
+
+        html += `
+        <div>
+            <b>${item.name}</b>
+            -
+            ${item.msv}
+            -
+            ${item.money}
+        </div>
+        `;
+    });
+
+    document
+    .getElementById('result')
+    .innerHTML = html;
+}
+
+</script>
+
+</body>
+</html>
+Lưu ý : 2 lệnh trên ta nhớ restart nó nhé!
+Ta kiểm tra nó qua chính web chúng ta lun " https://kmt.ngoctu123.id.vn "
+<img width="1920" height="602" alt="image" src="https://github.com/user-attachments/assets/bc90cf0f-2f0b-4c23-8a79-a6053fef4900" />
+Đã hoạt động được nhưng ta thử xem nút tải dữ liệu có hoạt động hay không
+<img width="1920" height="653" alt="Ảnh chụp màn hình 2026-12-04 040004" src="https://github.com/user-attachments/assets/0ddc60fe-7791-4a84-8152-f911584cb9d1" />
+# Kết luận 
+Trong bài tập này, em đã phát triển thành công một dịch vụ RESTful API bằng Node-RED. API được xây dựng thông qua các node HTTP In, Function và HTTP Response, cho phép xử lý dữ liệu và trả về kết quả dưới định dạng JSON. Hệ thống API được tích hợp với Nginx Reverse Proxy và sử dụng JavaScript Fetch API để giao tiếp giữa Frontend và Backend.
+Thông qua việc tích hợp API vào website, người dùng có thể gửi yêu cầu từ trình duyệt, nhận dữ liệu JSON từ Node-RED và hiển thị trực quan trên giao diện web.
