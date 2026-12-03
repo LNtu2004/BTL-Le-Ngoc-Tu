@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>KMT</title>
+</head>
+
+<body>
+
+<h1>LÊ NGỌC TÚ</h1>
+
+<p>Mã sinh viên: K225480106069</p>
+
+<p>Lớp: K59 KMT</p>
+
+<p>Hoan nghênh hoan nghênh</p>
+
+<h2>Website số 2</h2>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Bài tập lớn Node-RED API</title>
+</head>
+
+<body>
+
+<h1>LÊ NGỌC TÚ</h1>
+
+<p>MSSV: K225480106069</p>
+
+<h2>Danh sách sinh viên</h2>
+
+<button onclick="loadData()">
+Tải dữ liệu
+</button>
+
+<div id="result"></div>
+
+<script>
+
+async function loadData(){
+
+    const response =
+        await fetch('/api/tacke');
+
+    const data =
+        await response.json();
+
+    let html = '';
+
+    data.dssv.forEach(item => {
+
+        html += `
+        <div>
+            <b>${item.name}</b>
+            -
+            ${item.msv}
+            -
+            ${item.money}
+        </div>
+        `;
+    });
+
+    document
+    .getElementById('result')
+    .innerHTML = html;
+}
+
+</script>
+
+</body>
+</html>
