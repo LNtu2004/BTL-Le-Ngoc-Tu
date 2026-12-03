@@ -161,3 +161,36 @@ services:
     restart: unless-stopped
     command: tunnel run --token eyJhIjoiOTBjNjQ5ZjI0YjFlYmFjZGFmNWM1NmM2OGI2MTA0ZWEiLCJ0IjoiNGRjODhmODAtZjMyYi00MDVkLThiZGItMGE4MTMzMjJhZTQ4IiwicyI6Ik9EQXlOV00yTmpNdFpqZ3dNeTAwWm1VMExUa3dPV1F0TTJRNE5UWmtaVFUyTTJNeFkyWTBORGs0TlRndE0yTXlaUzAwWkdVMExXRTFOak10T1RNek5UUm1OMk0wWm1FNSJ9
 
+Sau đó tạo nginx.conf chạy " nano nginx/nginx.conf " và nhập lệnh :
+ events {}
+
+http {
+
+    include /etc/nginx/conf.d/*.conf;
+
+} 
+Rồi tạo Virtual Host web 1 chạy " nano nginx/nginx.conf " và nhập lệnh :
+server {
+
+    listen 80;
+
+    server_name k59kmt.ngoctu123.id.vn;
+
+    root /var/www/site1;
+
+    index index.html;
+
+}
+Tạo tiếp ở web 2 chạy " nano nginx/conf.d/kmt.conf " và cũng nhập lệnh :
+server {
+
+    listen 80;
+
+    server_name kmt.ngoctu123.id.vn;
+
+    root /var/www/site2;
+
+    index index.html;
+
+}
+
