@@ -98,6 +98,7 @@ mkdir site2
 mkdir -p nginx/conf.d
 mkdir mysql
 mkdir cloudflared
+
 Sau khi tạo xong thì ta có sơ đồ như sau:
 <img width="478" height="210" alt="Ảnh chụp màn hình 2026-12-03 222737" src="https://github.com/user-attachments/assets/9e08ba23-78cf-4745-8ba0-2491dcfc67fd" />
 
