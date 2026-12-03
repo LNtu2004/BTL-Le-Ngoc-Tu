@@ -174,7 +174,9 @@ http {
     include /etc/nginx/conf.d/*.conf;
 
 } 
+
 Rồi tạo Virtual Host web 1 chạy " nano nginx/nginx.conf " và nhập lệnh :
+
 server {
 
     listen 80;
@@ -188,6 +190,7 @@ server {
 }
 
 Tạo tiếp ở web 2 chạy " nano nginx/conf.d/kmt.conf " và cũng nhập lệnh :
+
 server {
 
     listen 80;
