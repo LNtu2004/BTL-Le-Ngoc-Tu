@@ -162,6 +162,7 @@ services:
     command: tunnel run --token eyJhIjoiOTBjNjQ5ZjI0YjFlYmFjZGFmNWM1NmM2OGI2MTA0ZWEiLCJ0IjoiNGRjODhmODAtZjMyYi00MDVkLThiZGItMGE4MTMzMjJhZTQ4IiwicyI6Ik9EQXlOV00yTmpNdFpqZ3dNeTAwWm1VMExUa3dPV1F0TTJRNE5UWmtaVFUyTTJNeFkyWTBORGs0TlRndE0yTXlaUzAwWkdVMExXRTFOak10T1RNek5UUm1OMk0wWm1FNSJ9
 
 Sau đó tạo nginx.conf chạy " nano nginx/nginx.conf " và nhập lệnh :
+
  events {}
 
 http {
@@ -181,6 +182,7 @@ server {
     index index.html;
 
 }
+
 Tạo tiếp ở web 2 chạy " nano nginx/conf.d/kmt.conf " và cũng nhập lệnh :
 server {
 
@@ -193,6 +195,7 @@ server {
     index index.html;
 
 }
+
 6 Tạo tiêu đề cho nó in ra màn hình ở web 1 và 2 
 # Web 1 
 Nhập " nano site1/index.html " nó sẽ mở 1 giao diện rồi ta nhập lệnh dưới vào 
