@@ -193,4 +193,30 @@ server {
     index index.html;
 
 }
+6 Tạo tiêu đề cho nó in ra màn hình ở web 1 và 2 
+# Web 1 
+Nhập " nano site1/index.html " nó sẽ mở 1 giao diện rồi ta nhập lệnh dưới vào 
+<html>
+<head>
+<meta charset="UTF-8">
+<title>K59KMT</title>
+</head>
+
+<body>
+
+<h1>LÊ NGỌC TÚ</h1>
+
+<p>Mã sinh viên: K225480106069</p>
+
+<p>Lớp: K59 KMT</p>
+
+<p>Xin chào các bạn của tôi</p>
+
+<h2>Website số 1</h2>
+
+</body>
+</html>
+
+# Web 2 
+Nhập " nano site2/index.html " làm nó như trên 
 
