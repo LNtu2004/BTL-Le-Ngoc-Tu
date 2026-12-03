@@ -47,4 +47,4 @@ Yêu cầu kỹ thuật: Chụp toàn bộ màn hình (Full-screen) để hiển
 
 Tổng kết học thuật: Kết thúc mỗi bài tập, sinh viên phải viết mục "Tổng kết và bài học kinh nghiệm" nhằm phân tích các lỗi kỹ thuật đã gặp phải, phương pháp khắc phục và kiến thức rút ra.
 
-# Bài làm
+# II. Bài làm
