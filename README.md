@@ -48,6 +48,20 @@ Yêu cầu kỹ thuật: Chụp toàn bộ màn hình (Full-screen) để hiển
 Tổng kết học thuật: Kết thúc mỗi bài tập, sinh viên phải viết mục "Tổng kết và bài học kinh nghiệm" nhằm phân tích các lỗi kỹ thuật đã gặp phải, phương pháp khắc phục và kiến thức rút ra.
 
 # II. Bài làm
+1. Mục tiêu
+
+Xây dựng môi trường máy chủ Linux sử dụng Docker và Docker Compose để triển khai đồng thời nhiều dịch vụ:
+
+Nginx
+Node-RED
+MariaDB
+phpMyAdmin
+Cloudflared
+
+Đồng thời cấu hình Nginx vận hành độc lập hai website trên hai tên miền:
+
+https://k59kmt.ngoctu123.id.vn
+https://kmt.ngoctu123.id.vn
 1.  Khởi tạo môi trường ảo hóa Linux OS 
 Em sử dụng công cụ WSL để làm bài trên.
 # Cài đặt 
