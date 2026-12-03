@@ -69,7 +69,12 @@ Em sử dụng công cụ WSL để làm bài trên.
 Mở PowerShell (Run as Administrator) và chạy lệnh: " wsl --install " Sau khi cài xong bạn cần khơi động lại máy, mở lại máy tính mình thì nó sẽ hiện cửa sổ giao diện sẽ như này : 
 <img width="1357" height="828" alt="image" src="https://github.com/user-attachments/assets/e5071894-488b-4f90-932b-0b9776c4a52e" />
 3.Chuẩn bị hệ thống  
+Bước 1: 
 Mở ứng dụng WSL lên nhập lệnh " pwd" và " docker --version " và " lsb_release -a " . Ba lệnh này sẽ hiển thị đường dẫn thư mục hiện tại mà bạn đang đứng trong terminal , kiểm tra phiên bản docker của bạn và ubuntu của WSL bạn là bản nào .
 <img width="482" height="210" alt="image" src="https://github.com/user-attachments/assets/168c7942-c5e8-499b-a6a2-d8d2e2e230e3" />
-
+Bước 2 Cài Docker
+Nhập tiếp lệnh " sudo apt update " và " sudo apt install -y docker.io " Hai lệnh này sẽ cập nhật danh sách phần mềm, sau đó cài đặt tự động Docker vào môi trường Linux của bạn.
+Bước 3 Kiểm tra Docker daemon
+Bằng lệnh " sudo service docker start " ( nhớ nhập password lúc bạn thiết lập ubuntu nhé ! ) và " sudo docker ps "
+<img width="1596" height="192" alt="image" src="https://github.com/user-attachments/assets/660937aa-5ac3-4d36-8f1b-45a03944ecad" />
 
