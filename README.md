@@ -62,9 +62,10 @@ Cloudflared
 
 https://k59kmt.ngoctu123.id.vn
 https://kmt.ngoctu123.id.vn
-1.  Khởi tạo môi trường ảo hóa Linux OS 
+2.  Khởi tạo môi trường ảo hóa Linux OS 
 Em sử dụng công cụ WSL để làm bài trên.
 # Cài đặt 
 Mở PowerShell (Run as Administrator) và chạy lệnh: " wsl --install " Sau khi cài xong bạn cần khơi động lại máy, mở lại máy tính mình thì nó sẽ hiện cửa sổ giao diện sẽ như này : 
 <img width="1357" height="828" alt="image" src="https://github.com/user-attachments/assets/e5071894-488b-4f90-932b-0b9776c4a52e" />
+3.Chuẩn bị hệ thống 
 
