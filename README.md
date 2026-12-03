@@ -273,6 +273,7 @@ Thông qua Cloudflare Tunnel, các website đã được công khai ra Internet 
 # Bài 2
 Bước 1: Mở Node-RED
 Thông qua web " http://localhost:1880 "
+
 Bước 2: Tạo API
 Kéo 3 node ra ngoài gồm : http in , function , http response.
 Với node 1 thì chỗ url ta thêm " /tacke " , 
