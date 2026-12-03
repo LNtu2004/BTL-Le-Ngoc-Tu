@@ -72,6 +72,7 @@ Mở PowerShell (Run as Administrator) và chạy lệnh: " wsl --install " Sau 
 3.Chuẩn bị hệ thống  
 Bước 1: 
 Mở ứng dụng WSL lên nhập lệnh " pwd" và " docker --version " và " lsb_release -a " . Ba lệnh này sẽ hiển thị đường dẫn thư mục hiện tại mà bạn đang đứng trong terminal , kiểm tra phiên bản docker của bạn và ubuntu của WSL bạn là bản nào .
+
 <img width="482" height="210" alt="image" src="https://github.com/user-attachments/assets/168c7942-c5e8-499b-a6a2-d8d2e2e230e3" />
 
 Bước 2 Cài Docker
