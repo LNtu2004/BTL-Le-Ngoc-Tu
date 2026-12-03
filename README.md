@@ -84,6 +84,7 @@ Bước 4: Cài Docker Compose
 Cài bằng lệnh " sudo apt install docker-compose -y "
 <img width="1067" height="351" alt="Ảnh chụp màn hình 2026-12-03 222837" src="https://github.com/user-attachments/assets/c826b6fd-be5d-4d5d-885b-f84ce1845c25" />
 4. Tạo project
+
 cd ~
 
 mkdir BTL_LeNgocTu_K225480106069
@@ -97,4 +98,66 @@ mkdir mysql
 mkdir cloudflared
 Sau khi tạo xong thì ta có sơ đồ như sau:
 <img width="478" height="210" alt="Ảnh chụp màn hình 2026-12-03 222737" src="https://github.com/user-attachments/assets/9e08ba23-78cf-4745-8ba0-2491dcfc67fd" />
+
+5.Cấu hình 
+Tạo file docker-compose: " nano docker-compose.yml "
+Nhập 
+services:
+
+  nginx:
+    image: nginx:latest
+    container_name: nginx
+
+    restart: always
+
+    ports:
+      - "80:80"
+
+    volumes:
+      - ./nginx/nginx.conf:/etc/nginx/nginx.conf
+      - ./nginx/conf.d:/etc/nginx/conf.d
+
+      - ./site1:/var/www/site1
+      - ./site2:/var/www/site2
+
+  nodered:
+    image: nodered/node-red
+
+    container_name: nodered
+
+    restart: always
+
+    ports:
+      - "1880:1880"
+
+  mariadb:
+    image: mariadb
+
+    container_name: mariadb
+
+    restart: always
+
+    environment:
+      MYSQL_ROOT_PASSWORD: 123456
+      MYSQL_DATABASE: btl
+
+  phpmyadmin:
+
+    image: phpmyadmin/phpmyadmin
+
+    container_name: phpmyadmin
+
+    restart: always
+
+    ports:
+      - "8080:80"
+
+    environment:
+      PMA_HOST: mariadb
+ 
+  cloudflared:
+    image: cloudflare/cloudflared:latest
+    container_name: cloudflared
+    restart: unless-stopped
+    command: tunnel run --token eyJhIjoiOTBjNjQ5ZjI0YjFlYmFjZGFmNWM1NmM2OGI2MTA0ZWEiLCJ0IjoiNGRjODhmODAtZjMyYi00MDVkLThiZGItMGE4MTMzMjJhZTQ4IiwicyI6Ik9EQXlOV00yTmpNdFpqZ3dNeTAwWm1VMExUa3dPV1F0TTJRNE5UWmtaVFUyTTJNeFkyWTBORGs0TlRndE0yTXlaUzAwWkdVMExXRTFOak10T1RNek5UUm1OMk0wWm1FNSJ9
 
