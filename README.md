@@ -297,7 +297,7 @@ node 2 ta thêm
 Còn node 3 ta để mặc định .
 <img width="1920" height="967" alt="image" src="https://github.com/user-attachments/assets/a636f42d-71ff-49f6-9c57-7d374d07d3b2" />
 <img width="1916" height="963" alt="image" src="https://github.com/user-attachments/assets/befd5c3f-6e5a-4cc1-be51-1252e2a4e71e" />
-Sau đó nối nó với nhau từ trái qua phải rồi nhấn deloy là được
+Bước 3 Sau đó nối nó với nhau từ trái qua phải rồi nhấn deloy là được
 <img width="1920" height="967" alt="image" src="https://github.com/user-attachments/assets/e4540737-93e4-4651-ac9e-d72c74d89aab" />
 Kiểm tra api tacke xem nó có trả về đúng dữ liệu mà ta nhập vô function hay không qua web " http://localhost:1880/tacke "
 <img width="1920" height="450" alt="Ảnh chụp màn hình 2026-12-04 032834" src="https://github.com/user-attachments/assets/00850c81-a1df-40d6-8034-dcf4a43da145" />
@@ -385,11 +385,15 @@ async function loadData(){
 
 </body>
 </html>
+
 Lưu ý : 2 lệnh trên ta nhớ restart nó nhé!
 Ta kiểm tra nó qua chính web chúng ta lun " https://kmt.ngoctu123.id.vn "
 <img width="1920" height="602" alt="image" src="https://github.com/user-attachments/assets/bc90cf0f-2f0b-4c23-8a79-a6053fef4900" />
+
 Đã hoạt động được nhưng ta thử xem nút tải dữ liệu có hoạt động hay không
+
 <img width="1920" height="653" alt="Ảnh chụp màn hình 2026-12-04 040004" src="https://github.com/user-attachments/assets/0ddc60fe-7791-4a84-8152-f911584cb9d1" />
+
 # Kết luận 
 Trong bài tập này, em đã phát triển thành công một dịch vụ RESTful API bằng Node-RED. API được xây dựng thông qua các node HTTP In, Function và HTTP Response, cho phép xử lý dữ liệu và trả về kết quả dưới định dạng JSON. Hệ thống API được tích hợp với Nginx Reverse Proxy và sử dụng JavaScript Fetch API để giao tiếp giữa Frontend và Backend.
 Thông qua việc tích hợp API vào website, người dùng có thể gửi yêu cầu từ trình duyệt, nhận dữ liệu JSON từ Node-RED và hiển thị trực quan trên giao diện web.
