@@ -219,4 +219,25 @@ Nhập " nano site1/index.html " nó sẽ mở 1 giao diện rồi ta nhập l�
 
 # Web 2 
 Nhập " nano site2/index.html " làm nó như trên 
+  GNU nano 8.7.1                                       site2/index.html *                                               <!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>KMT</title>
+</head>
+
+<body>
+
+<h1>LÊ NGỌC TÚ</h1>
+
+<p>Mã sinh viên: K225480106069</p>
+
+<p>Lớp: K59 KMT</p>
+
+<p>Hoan nghênh hoan nghênh</p>
+
+<h2>Website số 2</h2>
+
+</body>
+</html>
 
