@@ -62,6 +62,7 @@ Cloudflared
 
 https://k59kmt.ngoctu123.id.vn
 https://kmt.ngoctu123.id.vn
+
 2.  Khởi tạo môi trường ảo hóa Linux OS 
 Em sử dụng công cụ WSL để làm bài trên.
 # Cài đặt 
