@@ -243,4 +243,10 @@ Nhập " nano site2/index.html " làm nó như trên
 Ảnh minh chứng :
 <img width="1920" height="402" alt="image" src="https://github.com/user-attachments/assets/e3b5f643-3194-463d-83f8-d2229f272b0d" />
 <img width="1920" height="386" alt="image" src="https://github.com/user-attachments/assets/b625153e-beae-4f79-b8a1-1ad625aa97b0" />
+<img width="1920" height="974" alt="Ảnh chụp màn hình 2026-12-03 233053" src="https://github.com/user-attachments/assets/060f3511-0ff9-4fdc-802e-bae687287dc8" />
+<img width="1920" height="980" alt="Ảnh chụp màn hình 2026-12-03 233150" src="https://github.com/user-attachments/assets/f0285573-7859-45f4-8d32-75b0b335523e" />
+<img width="1920" height="915" alt="Ảnh chụp màn hình 2026-12-04 002523" src="https://github.com/user-attachments/assets/ff74a568-a4bf-40da-90b4-9b274dc9e464" />
+Sơ đồ cây và các hoạt động chạy được:
+<img width="1920" height="564" alt="Ảnh chụp màn hình 2026-12-04 015629" src="https://github.com/user-attachments/assets/4ed73a90-fcdf-4eb3-b62a-cd2c85444f1f" />
+<img width="686" height="345" alt="image" src="https://github.com/user-attachments/assets/5f828fe9-91e1-48b6-9458-cf097e3634c2" />
 
