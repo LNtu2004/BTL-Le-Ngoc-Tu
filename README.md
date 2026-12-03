@@ -240,4 +240,7 @@ Nhập " nano site2/index.html " làm nó như trên
 
 </body>
 </html>
+Ảnh minh chứng :
+<img width="1920" height="402" alt="image" src="https://github.com/user-attachments/assets/e3b5f643-3194-463d-83f8-d2229f272b0d" />
+<img width="1920" height="386" alt="image" src="https://github.com/user-attachments/assets/b625153e-beae-4f79-b8a1-1ad625aa97b0" />
 
