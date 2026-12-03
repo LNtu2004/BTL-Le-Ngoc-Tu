@@ -48,6 +48,7 @@ Yêu cầu kỹ thuật: Chụp toàn bộ màn hình (Full-screen) để hiển
 Tổng kết học thuật: Kết thúc mỗi bài tập, sinh viên phải viết mục "Tổng kết và bài học kinh nghiệm" nhằm phân tích các lỗi kỹ thuật đã gặp phải, phương pháp khắc phục và kiến thức rút ra.
 
 # II. Bài làm
+# Bài 1
 1. Mục tiêu
 
 Xây dựng môi trường máy chủ Linux sử dụng Docker và Docker Compose để triển khai đồng thời nhiều dịch vụ:
@@ -252,4 +253,36 @@ Nhập " nano site2/index.html " làm nó như trên
 Sơ đồ cây và các hoạt động chạy được:
 <img width="1920" height="564" alt="Ảnh chụp màn hình 2026-12-04 015629" src="https://github.com/user-attachments/assets/4ed73a90-fcdf-4eb3-b62a-cd2c85444f1f" />
 <img width="686" height="345" alt="image" src="https://github.com/user-attachments/assets/5f828fe9-91e1-48b6-9458-cf097e3634c2" />
+# Bài 2
+Bước 1: Mở Node-RED
+Thông qua web " http://localhost:1880 "
+Bước 2: Tạo API
+Kéo 3 node ra ngoài gồm : http in , function , http response.
+Với node 1 thì chỗ url ta thêm " /tacke " , 
+node 2 ta thêm 
+" msg.payload = {
+    ok: 1,
+    msg: "Thành công",
+    dssv: [
+        {
+            name: "Lê Ngọc Tú",
+            msv: "K225480106069",
+            money: 1000
+        },
+        {
+            name: "Nguyễn Văn A",
+            msv: "123456",
+            money: 2000
+        }
+    ]
+};
+
+return msg; "
+Còn node 3 ta để mặc định 
+<img width="1920" height="967" alt="image" src="https://github.com/user-attachments/assets/a636f42d-71ff-49f6-9c57-7d374d07d3b2" />
+<img width="1916" height="963" alt="image" src="https://github.com/user-attachments/assets/befd5c3f-6e5a-4cc1-be51-1252e2a4e71e" />
+Sau đó nối nó với nhau từ trái qua phải rồi nhấn deloy là được
+<img width="1920" height="967" alt="image" src="https://github.com/user-attachments/assets/e4540737-93e4-4651-ac9e-d72c74d89aab" />
+Kiểm tra api tacke xem nó có trả về đúng dữ liệu mà ta nhập vô function hay không qua web " http://localhost:1880/tacke "
+<img width="1920" height="450" alt="Ảnh chụp màn hình 2026-12-04 032834" src="https://github.com/user-attachments/assets/00850c81-a1df-40d6-8034-dcf4a43da145" />
 
