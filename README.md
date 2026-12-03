@@ -72,12 +72,29 @@ Mở PowerShell (Run as Administrator) và chạy lệnh: " wsl --install " Sau 
 Bước 1: 
 Mở ứng dụng WSL lên nhập lệnh " pwd" và " docker --version " và " lsb_release -a " . Ba lệnh này sẽ hiển thị đường dẫn thư mục hiện tại mà bạn đang đứng trong terminal , kiểm tra phiên bản docker của bạn và ubuntu của WSL bạn là bản nào .
 <img width="482" height="210" alt="image" src="https://github.com/user-attachments/assets/168c7942-c5e8-499b-a6a2-d8d2e2e230e3" />
+
 Bước 2 Cài Docker
 Nhập tiếp lệnh " sudo apt update " và " sudo apt install -y docker.io " Hai lệnh này sẽ cập nhật danh sách phần mềm, sau đó cài đặt tự động Docker vào môi trường Linux của bạn.
+
 Bước 3 Kiểm tra Docker daemon
 Bằng lệnh " sudo service docker start " ( nhớ nhập password lúc bạn thiết lập ubuntu nhé ! ) và " sudo docker ps "
 <img width="1596" height="192" alt="image" src="https://github.com/user-attachments/assets/660937aa-5ac3-4d36-8f1b-45a03944ecad" />
 Bước 4: Cài Docker Compose
+
 Cài bằng lệnh " sudo apt install docker-compose -y "
 <img width="1067" height="351" alt="Ảnh chụp màn hình 2026-12-03 222837" src="https://github.com/user-attachments/assets/c826b6fd-be5d-4d5d-885b-f84ce1845c25" />
+4. Tạo project
+cd ~
+
+mkdir BTL_LeNgocTu_K225480106069
+
+cd BTL_LeNgocTu_K225480106069
+
+mkdir site1
+mkdir site2
+mkdir -p nginx/conf.d
+mkdir mysql
+mkdir cloudflared
+Sau khi tạo xong thì ta có sơ đồ như sau:
+<img width="478" height="210" alt="Ảnh chụp màn hình 2026-12-03 222737" src="https://github.com/user-attachments/assets/9e08ba23-78cf-4745-8ba0-2491dcfc67fd" />
 
