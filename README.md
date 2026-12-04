@@ -1,30 +1,14 @@
-TRƯỜNG ĐẠI HỌC KỸ THUẬT CÔNG NGHIỆP
-
-KHOA ĐIỆN TỬ
-
-Bộ môn: Công nghệ thông tin
-
-
-BÀI TẬP LỚN
-
-HỌC PHẦN
-
-PHÁT TRIỂN ỨNG DỤNG TRÊN NỀN WEB
-
-ĐỀ TÀI:
-XÂY DỰNG HẠ TẦNG MULTI-DOMAIN HOSTING VỚI DOCKER
-VÀ TÍCH HỢP RESTFUL API NODE-RED
-
-
-Sinh viên : Lê Ngọc Tú
-
-Mã sinh viên : K225480106069
-
-Lớp : K59KMT
-
-Giáo viên hướng dẫn : ThS. Đỗ Duy Cốp
-
-Thái Nguyên - 2026
+TRANG THÔNG TIN SINH VIÊN VÀ SẢN PHẨM
+Hạng mục	Nội dung
+Họ và tên	Lê Ngọc Tú
+Mã sinh viên	K225480106069
+Lớp	K59KMT
+Học phần	Phát triển ứng dụng trên nền web
+Thư mục gốc / Project	BTL_LeNgocTu_K225480106069
+Website 1	https://k59kmt.ngoctu123.id.vn
+Website 2	https://kmt.ngoctu123.id.vn
+Endpoint API	https://kmt.ngoctu123.id.vn/api/tacke
+Mã nguồn	https://github.com/LNtu2004/BTL-Le-Ngoc-Tu
 
 # BÀI TẬP LỚN Phát triển ứng dụng trên nền web 
 # Lê Ngọc Tú - K225480106069
